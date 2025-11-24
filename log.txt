@@ -1,0 +1,82 @@
+Nov 16 23:28:35 ubuntu-linux-2404 systemd[1]: Starting docker.service - Docker Application Container Engine...
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.277637885+05:30" level=info msg="Starting up"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.277960843+05:30" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.278002760+05:30" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/var/run/cdi
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.278009510+05:30" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/etc/cdi
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.278056718+05:30" level=info msg="detected 127.0.0.53 nameserver, assuming systemd-resolved, so using resolv.conf: /run/systemd/resolve/resolv.conf"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.297461135+05:30" level=info msg="Creating a containerd client" address=/run/containerd/containerd.sock timeout=1m0s
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.299875093+05:30" level=info msg="Loading containers: start."
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.299890218+05:30" level=info msg="Starting daemon with containerd snapshotter integration enabled"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.300633385+05:30" level=info msg="Restoring containers: start."
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.314504343+05:30" level=info msg="Deleting nftables IPv4 rules" error="exit status 1"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.320611343+05:30" level=info msg="Deleting nftables IPv6 rules" error="exit status 1"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.393341218+05:30" level=info msg="Loading containers: done."
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.398992926+05:30" level=info msg="Docker daemon" commit=198b5e3 containerd-snapshotter=true storage-driver=overlayfs version=29.0.1
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.399078593+05:30" level=info msg="Initializing buildkit"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.406284260+05:30" level=info msg="Completed buildkit initialization"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.410110343+05:30" level=info msg="Daemon has completed initialization"
+Nov 16 23:28:35 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:28:35.410123843+05:30" level=info msg="API listen on /run/docker.sock"
+Nov 16 23:28:35 ubuntu-linux-2404 systemd[1]: Started docker.service - Docker Application Container Engine.
+Nov 16 23:29:15 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:29:15.300844945+05:30" level=info msg="Processing signal 'terminated'"
+Nov 16 23:29:15 ubuntu-linux-2404 systemd[1]: Stopping docker.service - Docker Application Container Engine...
+Nov 16 23:29:15 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:29:15.311559862+05:30" level=info msg="stopping event stream following graceful shutdown" error="<nil>" module=libcontainerd namespace=moby
+Nov 16 23:29:15 ubuntu-linux-2404 dockerd[5112]: time="2025-11-16T23:29:15.319549237+05:30" level=info msg="Daemon shutdown complete"
+Nov 16 23:29:15 ubuntu-linux-2404 systemd[1]: docker.service: Deactivated successfully.
+Nov 16 23:29:15 ubuntu-linux-2404 systemd[1]: Stopped docker.service - Docker Application Container Engine.
+-- Boot cf147d9d6c7948028e1fb4337aff1942 --
+Nov 16 23:29:27 ubuntu-linux-2404 systemd[1]: Starting docker.service - Docker Application Container Engine...
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.789320419+05:30" level=info msg="Starting up"
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.791220002+05:30" level=info msg="OTEL tracing is not configured, using no-op tracer provider"
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.791778961+05:30" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/var/run/cdi
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.791850211+05:30" level=info msg="CDI directory does not exist, skipping: failed to monitor for changes: no such file or directory" dir=/etc/cdi
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.792486294+05:30" level=info msg="detected 127.0.0.53 nameserver, assuming systemd-resolved, so using resolv.conf: /run/systemd/resolve/resolv.conf"
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.872693753+05:30" level=info msg="Creating a containerd client" address=/run/containerd/containerd.sock timeout=1m0s
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.879705669+05:30" level=info msg="Loading containers: start."
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.879888419+05:30" level=info msg="Starting daemon with containerd snapshotter integration enabled"
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.881783086+05:30" level=info msg="Restoring containers: start."
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.900531378+05:30" level=info msg="Deleting nftables IPv4 rules" error="exit status 1"
+Nov 16 23:29:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:27.903460169+05:30" level=info msg="Deleting nftables IPv6 rules" error="exit status 1"
+Nov 16 23:29:28 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:28.037079378+05:30" level=info msg="Loading containers: done."
+Nov 16 23:29:28 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:28.041644503+05:30" level=info msg="Docker daemon" commit=198b5e3 containerd-snapshotter=true storage-driver=overlayfs version=29.0.1
+Nov 16 23:29:28 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:28.042117294+05:30" level=info msg="Initializing buildkit"
+Nov 16 23:29:28 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:28.050781169+05:30" level=info msg="Completed buildkit initialization"
+Nov 16 23:29:28 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:28.053144628+05:30" level=info msg="Daemon has completed initialization"
+Nov 16 23:29:28 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:29:28.053167711+05:30" level=info msg="API listen on /run/docker.sock"
+Nov 16 23:29:28 ubuntu-linux-2404 systemd[1]: Started docker.service - Docker Application Container Engine.
+Nov 16 23:31:54 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:31:54.037417364+05:30" level=info msg="image pulled" digest="sha256:da930b8346c5775456b8d43044f34d35aea5ed2e97c99112c181412b44620c1a" remote="docker.io/hyperledger/fabric-peer:2.5.14"
+Nov 16 23:31:54 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:31:54.057464156+05:30" level=info msg="image created" imageID="sha256:da930b8346c5775456b8d43044f34d35aea5ed2e97c99112c181412b44620c1a" tag="docker.io/hyperledger/fabric-peer:latest"
+Nov 16 23:31:54 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:31:54.071824697+05:30" level=info msg="image created" imageID="sha256:da930b8346c5775456b8d43044f34d35aea5ed2e97c99112c181412b44620c1a" tag="docker.io/hyperledger/fabric-peer:2.5"
+Nov 16 23:32:02 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:02.689062535+05:30" level=info msg="image pulled" digest="sha256:d29673a25a098a3841b8a5eedd0c5c3bb6ecf465248d9a67710ed3dba6852a16" remote="docker.io/hyperledger/fabric-orderer:2.5.14"
+Nov 16 23:32:02 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:02.706580118+05:30" level=info msg="image created" imageID="sha256:d29673a25a098a3841b8a5eedd0c5c3bb6ecf465248d9a67710ed3dba6852a16" tag="docker.io/hyperledger/fabric-orderer:latest"
+Nov 16 23:32:02 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:02.719746035+05:30" level=info msg="image created" imageID="sha256:d29673a25a098a3841b8a5eedd0c5c3bb6ecf465248d9a67710ed3dba6852a16" tag="docker.io/hyperledger/fabric-orderer:2.5"
+Nov 16 23:32:40 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:40.872757053+05:30" level=info msg="image pulled" digest="sha256:6bb9254ee4519f30a235df4bee1b3b3aa894bc25bdda696279335a72b39022a8" remote="docker.io/hyperledger/fabric-ccenv:2.5.14"
+Nov 16 23:32:40 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:40.892142095+05:30" level=info msg="image created" imageID="sha256:6bb9254ee4519f30a235df4bee1b3b3aa894bc25bdda696279335a72b39022a8" tag="docker.io/hyperledger/fabric-ccenv:latest"
+Nov 16 23:32:40 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:40.903582178+05:30" level=info msg="image created" imageID="sha256:6bb9254ee4519f30a235df4bee1b3b3aa894bc25bdda696279335a72b39022a8" tag="docker.io/hyperledger/fabric-ccenv:2.5"
+Nov 16 23:32:58 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:58.238111186+05:30" level=info msg="image pulled" digest="sha256:6b5e2836442516990e9e49a9dd0c268ca7b4ad37e03921f253a9a43c124eb62a" remote="docker.io/hyperledger/fabric-baseos:2.5.14"
+Nov 16 23:32:58 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:58.257381186+05:30" level=info msg="image created" imageID="sha256:6b5e2836442516990e9e49a9dd0c268ca7b4ad37e03921f253a9a43c124eb62a" tag="docker.io/hyperledger/fabric-baseos:latest"
+Nov 16 23:32:58 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:32:58.267889853+05:30" level=info msg="image created" imageID="sha256:6b5e2836442516990e9e49a9dd0c268ca7b4ad37e03921f253a9a43c124eb62a" tag="docker.io/hyperledger/fabric-baseos:2.5"
+Nov 16 23:33:20 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:20.048839988+05:30" level=info msg="image pulled" digest="sha256:1b64dc702bd400e14c8f452dedc0359b7dc06679b751b08937eb2bf2865fed40" remote="docker.io/hyperledger/fabric-ca:1.5.15"
+Nov 16 23:33:20 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:20.066313447+05:30" level=info msg="image created" imageID="sha256:1b64dc702bd400e14c8f452dedc0359b7dc06679b751b08937eb2bf2865fed40" tag="docker.io/hyperledger/fabric-ca:latest"
+Nov 16 23:33:20 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:20.075992447+05:30" level=info msg="image created" imageID="sha256:1b64dc702bd400e14c8f452dedc0359b7dc06679b751b08937eb2bf2865fed40" tag="docker.io/hyperledger/fabric-ca:1.5"
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.207767949+05:30" level=info msg="image pulled" digest="sha256:e3652a00a2fabd16ce889f0aa32c38eec347b997e73bd09e69c962ec7f8732ee" remote="docker.io/library/busybox:latest"
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.336618074+05:30" level=info msg="sbJoin: gwep4 ''->'d69432913f3c', gwep6 ''->''" eid=d69432913f3c ep=youthful_chebyshev net=bridge nid=2adec881cdc2
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.351672449+05:30" level=info msg="ignoring event" container=86d762abf88da6073f211eb819e93a833b33c0f3ee692bb8d0009418ad95db48 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.454133116+05:30" level=info msg="sbJoin: gwep4 ''->'5fad4d90bbbf', gwep6 ''->''" eid=5fad4d90bbbf ep=agitated_driscoll net=bridge nid=2adec881cdc2
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.471209616+05:30" level=info msg="ignoring event" container=e82264be5f04f571fd7a85b69abf24f7935bd0f6da9cb3a0f7f956818b1e2ec8 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.569382991+05:30" level=info msg="sbJoin: gwep4 ''->'ead12c35c13d', gwep6 ''->''" eid=ead12c35c13d ep=affectionate_proskuriakova net=bridge nid=2adec881cdc2
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.580546241+05:30" level=info msg="ignoring event" container=26e199caa355f99128b0df12249278caf1ff0b6947c89820dda38dbee8cf58d6 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.681579741+05:30" level=info msg="sbJoin: gwep4 ''->'79fbf96908ba', gwep6 ''->''" eid=79fbf96908ba ep=laughing_nobel net=bridge nid=2adec881cdc2
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.692417116+05:30" level=info msg="ignoring event" container=35d59f9e82dcf35aea4d76395b48c2a96eda1bd85919fd598d43258ac38c3d1d module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.794500241+05:30" level=info msg="sbJoin: gwep4 ''->'fbff836a9c75', gwep6 ''->''" eid=fbff836a9c75 ep=wonderful_brown net=bridge nid=2adec881cdc2
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.805861699+05:30" level=info msg="ignoring event" container=38b53684910288e6575c23ab50866eb51fca0e3a685017ae204c12d950fb99e0 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.911821741+05:30" level=info msg="sbJoin: gwep4 ''->'df2c95d80afb', gwep6 ''->''" eid=df2c95d80afb ep=cool_heisenberg net=bridge nid=2adec881cdc2
+Nov 16 23:33:25 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:25.922970283+05:30" level=info msg="ignoring event" container=6e6c5d71c38412d7d1a75f8815027f570c917b8f56ba29632b4b41715ffdfa0b module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 16 23:33:26 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:26.135487074+05:30" level=info msg="sbJoin: gwep4 ''->'ebca53b5cbdc', gwep6 ''->''" eid=ebca53b5cbdc ep=eloquent_hertz net=bridge nid=2adec881cdc2
+Nov 16 23:33:26 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:26.227998325+05:30" level=info msg="ignoring event" container=82e132d19638aea8cd88d9dde35fd95faa3a09637576618f012e24c06215e10f module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 16 23:33:26 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:26.601624033+05:30" level=info msg="sbJoin: gwep4 ''->'bb0fc36c1bff', gwep6 ''->''" eid=bb0fc36c1bff ep=peer0.org2.example.com net=fabric_test nid=b6fe6355b8e5 spanID=0be41ef7ff4d4972 traceID=b4bec9940d92fbedffd205343e9c86ac
+Nov 16 23:33:26 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:26.602231408+05:30" level=info msg="sbJoin: gwep4 ''->'8dc79da5c095', gwep6 ''->''" eid=8dc79da5c095 ep=peer0.org1.example.com net=fabric_test nid=b6fe6355b8e5 spanID=f399924878f7f2fa traceID=b4bec9940d92fbedffd205343e9c86ac
+Nov 16 23:33:26 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:26.602465616+05:30" level=info msg="sbJoin: gwep4 ''->'1c570b87c44a', gwep6 ''->''" eid=1c570b87c44a ep=orderer.example.com net=fabric_test nid=b6fe6355b8e5 spanID=9eca4066957ea9c5 traceID=b4bec9940d92fbedffd205343e9c86ac
+Nov 16 23:33:26 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:26.999110408+05:30" level=info msg="sbJoin: gwep4 ''->'7cc60e6df247', gwep6 ''->''" eid=7cc60e6df247 ep=gallant_black net=bridge nid=2adec881cdc2
+Nov 16 23:33:27 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:33:27.038031950+05:30" level=info msg="ignoring event" container=3854d8910a3129dee5e7ec32697049bf0fe3b3086d23fe08e0de914688ab92b3 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+Nov 16 23:34:08 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:34:08.465559053+05:30" level=info msg="sbJoin: gwep4 ''->'9ac88cd8b1d9', gwep6 ''->''" eid=9ac88cd8b1d9 ep=epic_lamport net=bridge nid=2adec881cdc2
+Nov 16 23:34:20 ubuntu-linux-2404 dockerd[1686]: time="2025-11-16T23:34:20.829349267+05:30" level=info msg="ignoring event" container=25ce0a0daa1f72171187d9b93aeea59782df6e077f118ee0aa3bbca6d1858ed2 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
